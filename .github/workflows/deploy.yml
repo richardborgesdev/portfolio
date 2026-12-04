@@ -23,33 +23,35 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           submodules: recursive
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: yarn
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6 # version comes from packageManager in package.json
 
-      - name: Enable Corepack
-        run: corepack enable
+      - name: Setup Node.js
+        uses: actions/setup-node@v7.1.0 # v7.2.0 is less than 7 days old
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
 
       - name: Install dependencies
-        run: yarn install --frozen-lockfile
+        run: pnpm install --frozen-lockfile
       - name: Lint code
-        run: yarn lint
+        run: pnpm lint
+      - name: Check formatting
+        run: pnpm format:check
       - name: Type check
-        run: yarn typecheck
+        run: pnpm typecheck
       - name: Build website
-        run: yarn build
+        run: pnpm build
 
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           # Upload entire repository
           path: build
@@ -63,4 +65,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

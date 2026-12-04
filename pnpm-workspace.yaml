@@ -1,0 +1,7 @@
+# Install scripts that are not needed:
+# - core-js: only prints a funding message
+# - @swc/core: only checks the native binding, which comes as a platform-specific optional dependency
+allowBuilds:
+  core-js: false
+  core-js-pure: false
+  '@swc/core': false

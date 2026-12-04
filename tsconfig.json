@@ -2,7 +2,12 @@
   // This file is not used in compilation. It is here just for a nice editor experience.
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
-    "baseUrl": ".",
+    // TypeScript 6 deprecates baseUrl (set by @docusaurus/tsconfig); unset it
+    // and resolve the @site alias from this file instead
+    "baseUrl": null,
+    "paths": {
+      "@site/*": ["./*"]
+    },
     "skipLibCheck": true,
     "types": ["node", "@docusaurus/types"]
   },
@@ -10,10 +15,8 @@
     ".docusaurus",
     "build",
     "node_modules",
-    "eslint.config.mjs",
     "**/*.config.js",
     "**/*.config.mjs",
-    ".yarn",
     "learning-hubs/hubs"
   ]
 }
