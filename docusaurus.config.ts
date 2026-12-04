@@ -12,7 +12,7 @@ import {
 
 const config: Config = {
   title: 'Richard Borges',
-  tagline: 'Senior Frontend Engineer & Tech Enthusiast',
+  tagline: 'Fullstack & AI Engineer · Senior Software Engineer II at Jusbrasil',
   favicon: 'img/favicon.ico',
 
   // SEO and Social Media Metadata
@@ -51,13 +51,9 @@ const config: Config = {
     [
       'classic',
       {
-        docs: {
-          sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        },
+        // The home page is the CV; docs come from the learning-hubs plugin below
+        docs: false,
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -83,17 +79,17 @@ const config: Config = {
 
   themeConfig: {
     // Enhanced social media metadata
-    image: 'img/social-card.png', // We'll create this image
+    image: 'img/social-card.png',
     metadata: [
       {
         name: 'description',
         content:
-          'Portfolio of Richard Borges - Senior Frontend Engineer specializing in React, TypeScript, and modern web technologies. Based in Joinville, Brazil.',
+          'Richard Borges, Fullstack & AI Engineer with 13+ years building products end to end. Senior Software Engineer II at Jusbrasil (Jus IA). AI agents, multi-agent systems, MCP and context engineering on top of fullstack TypeScript and Node.js. Joinville, Brazil.',
       },
       {
         name: 'keywords',
         content:
-          'Richard Borges, Frontend Engineer, React, TypeScript, JavaScript, Web Development, Portfolio, Software Developer, Brazil',
+          'Richard Borges, AI Engineer, Fullstack Engineer, AI Agents, Multi-agent Systems, MCP, Context Engineering, RAG, TypeScript, Node.js, Brazil',
       },
       {
         name: 'author',
@@ -102,12 +98,12 @@ const config: Config = {
       // Open Graph metadata
       {
         property: 'og:title',
-        content: 'Richard Borges - Senior Frontend Engineer',
+        content: 'Richard Borges - Fullstack & AI Engineer',
       },
       {
         property: 'og:description',
         content:
-          'Senior Frontend Engineer with 6+ years of experience in React, TypeScript, and modern web technologies. Technical leader and mentor passionate about clean code and continuous learning.',
+          'Richard Borges, Fullstack & AI Engineer with 13+ years building products end to end. Senior Software Engineer II at Jusbrasil (Jus IA). AI agents, multi-agent systems, MCP and context engineering on top of fullstack TypeScript and Node.js. Joinville, Brazil.',
       },
       {
         property: 'og:image',
@@ -116,7 +112,7 @@ const config: Config = {
       },
       {
         property: 'og:image:alt',
-        content: 'Richard Borges - Senior Frontend Engineer Portfolio',
+        content: 'Richard Borges - Fullstack & AI Engineer',
       },
       {
         property: 'og:url',
@@ -137,12 +133,12 @@ const config: Config = {
       },
       {
         name: 'twitter:title',
-        content: 'Richard Borges - Senior Frontend Engineer',
+        content: 'Richard Borges - Fullstack & AI Engineer',
       },
       {
         name: 'twitter:description',
         content:
-          'Senior Frontend Engineer with expertise in React, TypeScript, and modern web technologies. Technical leader and mentor from Brazil.',
+          'Richard Borges, Fullstack & AI Engineer with 13+ years building products end to end. Senior Software Engineer II at Jusbrasil (Jus IA). AI agents, multi-agent systems, MCP and context engineering on top of fullstack TypeScript and Node.js. Joinville, Brazil.',
       },
       {
         name: 'twitter:image',
@@ -168,18 +164,11 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: '📄 Curriculum',
-        },
-        {
-          type: 'docSidebar',
           sidebarId: 'learningHubsSidebar',
           position: 'left',
           label: '📚 Learning Hubs',
           docsPluginId: 'learning-hubs',
         },
-        // { to: '/blog', label: 'Blog', position: 'left' },
         {
           href: 'https://github.com/richardborgesdev/portfolio',
           label: 'GitHub',
@@ -187,51 +176,6 @@ const config: Config = {
         },
       ],
     },
-    // footer: {
-    //   style: 'dark',
-    //   links: [
-    //     {
-    //       title: 'Docs',
-    //       items: [
-    //         {
-    //           label: 'Tutorial',
-    //           to: '/docs/intro',
-    //         },
-    //       ],
-    //     },
-    //     {
-    //       title: 'Community',
-    //       items: [
-    //         {
-    //           label: 'Stack Overflow',
-    //           href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-    //         },
-    //         {
-    //           label: 'Discord',
-    //           href: 'https://discordapp.com/invite/docusaurus',
-    //         },
-    //         {
-    //           label: 'X',
-    //           href: 'https://x.com/docusaurus',
-    //         },
-    //       ],
-    //     },
-    //     {
-    //       title: 'More',
-    //       items: [
-    //         // {
-    //         //   label: 'Blog',
-    //         //   to: '/blog',
-    //         // },
-    //         {
-    //           label: 'GitHub',
-    //           href: 'https://github.com/facebook/docusaurus',
-    //         },
-    //       ],
-    //     },
-    //   ],
-    //   copyright: `Copyright © ${new Date().getFullYear()} Richard Borges. Built with Docusaurus.`,
-    // },
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
