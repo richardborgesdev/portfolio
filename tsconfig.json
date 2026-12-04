@@ -13,7 +13,6 @@
     "eslint.config.mjs",
     "**/*.config.js",
     "**/*.config.mjs",
-    ".yarn",
     "learning-hubs/hubs"
   ]
 }

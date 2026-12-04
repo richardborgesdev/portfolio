@@ -1,0 +1,4 @@
+# core-js only prints a funding message on install; no build needed
+allowBuilds:
+  core-js: false
+  core-js-pure: false

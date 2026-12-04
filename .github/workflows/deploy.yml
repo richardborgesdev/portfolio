@@ -28,23 +28,23 @@ jobs:
           fetch-depth: 0
           submodules: recursive
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6 # version comes from packageManager in package.json
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: yarn
-
-      - name: Enable Corepack
-        run: corepack enable
+          node-version-file: .nvmrc
+          cache: pnpm
 
       - name: Install dependencies
-        run: yarn install --frozen-lockfile
+        run: pnpm install --frozen-lockfile
       - name: Lint code
-        run: yarn lint
+        run: pnpm lint
       - name: Type check
-        run: yarn typecheck
+        run: pnpm typecheck
       - name: Build website
-        run: yarn build
+        run: pnpm build
 
       - name: Setup Pages
         uses: actions/configure-pages@v4

@@ -9,15 +9,8 @@ dist
 .docusaurus
 .cache-loader
 
-# Yarn
-.yarn/cache
-.yarn/unplugged
-.yarn/build-state.yml
-.yarn/install-state.gz
-.pnp.*
-
 # Lock files
-yarn.lock
+pnpm-lock.yaml
 package-lock.json
 
 # Logs
