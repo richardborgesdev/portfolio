@@ -37,6 +37,7 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    faster: true, // Rspack + SWC via @docusaurus/faster (default in v4)
   },
 
   // Even if you don't use internationalization, you can use this field to set
