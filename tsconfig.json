@@ -15,7 +15,6 @@
     ".docusaurus",
     "build",
     "node_modules",
-    "eslint.config.mjs",
     "**/*.config.js",
     "**/*.config.mjs",
     "learning-hubs/hubs"

@@ -21,6 +21,6 @@ pnpm install
 pnpm start        # http://localhost:3000/portfolio/
 ```
 
-Other scripts: `pnpm build`, `pnpm serve`, `pnpm lint`, `pnpm typecheck`, `pnpm format`.
+Other scripts: `pnpm build`, `pnpm serve`, `pnpm typecheck`, `pnpm lint` ([oxlint](https://oxc.rs/docs/guide/usage/linter)) and `pnpm format` ([oxfmt](https://oxc.rs/docs/guide/usage/formatter)).
 
 To pull the latest content from `hubs`: `pnpm update-submodules`.
