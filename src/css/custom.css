@@ -70,6 +70,21 @@
   --ifm-color-danger: #dc3545;
 }
 
+/* Home page tokens: fills and the text on top of them, per theme */
+:root {
+  --rb-header-bg: #f8f9fa;
+  --rb-fill: #212529;
+  --rb-fill-hover: #000000;
+  --rb-on-fill: #ffffff;
+}
+
+[data-theme='dark'] {
+  --rb-header-bg: #2b3035;
+  --rb-fill: #f8f9fa;
+  --rb-fill-hover: #dee2e6;
+  --rb-on-fill: #212529;
+}
+
 /* Dark mode - inverted coolors palette */
 [data-theme='dark'] {
   /* Primary colors - light grays for dark mode */
@@ -124,8 +139,8 @@
   --ifm-font-color-base: #f8f9fa;
   --ifm-font-color-secondary: #adb5bd;
 
-  --ifm-link-color: #000000;
-  --ifm-link-hover-color: #dee2e6;
+  --ifm-link-color: #dee2e6;
+  --ifm-link-hover-color: #ffffff;
 
   --ifm-color-secondary: #adb5bd;
   --ifm-color-success: #51cf66;

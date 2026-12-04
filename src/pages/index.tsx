@@ -34,8 +34,8 @@ function CompactHeader() {
             </div>
             <div className={styles.contactRow}>
               <span>🇺🇸 Duolingo English Fluency: Advanced</span>
-              <Link className={styles.portfolioLink} to="/docs/intro">
-                View Portfolio 🚀
+              <Link className={styles.portfolioLink} to="/learning-hubs/intro">
+                Learning Hubs 📚
               </Link>
             </div>
             <div className={styles.socialLinks}>
@@ -50,12 +50,6 @@ function CompactHeader() {
                 className={styles.socialLink}
               >
                 GitHub
-              </Link>
-              <Link
-                to="https://richardborges.dev"
-                className={styles.socialLink}
-              >
-                Website
               </Link>
             </div>
           </div>
@@ -152,124 +146,112 @@ function EducationItem({
   );
 }
 
-function ProjectItem({
-  name,
-  description,
-  technologies,
-  link,
-  github,
-}: {
-  name: string;
-  description: string;
-  technologies: string[];
-  link?: string;
-  github?: string;
-}) {
-  return (
-    <div className={styles.projectItem}>
-      <div className={styles.projectHeader}>
-        <h3 className={styles.projectName}>{name}</h3>
-        <div className={styles.projectLinks}>
-          {link && (
-            <Link to={link} className={styles.projectLink}>
-              🔗 Live Demo
-            </Link>
-          )}
-          {github && (
-            <Link to={github} className={styles.projectLink}>
-              💻 GitHub
-            </Link>
-          )}
-        </div>
-      </div>
-      <p className={styles.projectDescription}>{description}</p>
-      <div className={styles.technologies}>
-        {technologies.map((tech, index) => (
-          <SkillBadge key={index} skill={tech} />
-        ))}
-      </div>
-    </div>
-  );
-}
-
 export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
 
   const skills = {
-    frontend: [
-      'React',
+    ai: [
+      'AI Agents',
+      'Multi-agent Systems',
+      'MCP & Tool Calling',
+      'Context Engineering',
+      'Mastra',
+      'Claude Code',
+      'AI-assisted Delivery',
+    ],
+    fullstack: [
       'TypeScript',
-      'JavaScript',
-      'HTML/CSS',
-      'Vue.js',
-      'Frontend Architecture',
-    ],
-    backend: [
       'Node.js',
-      'Full Stack Development',
-      'API Development',
-      'Database Design',
-      'System Architecture',
-      'BPM/ECM/EQM',
+      'React',
+      'Vue.js',
+      'APIs & BFFs',
+      'System Design',
     ],
-    tools: ['Git', 'Scrum', 'Agile', 'Technical Leadership', 'Mentoring'],
-    soft: [
-      'Team Leadership',
-      'Career Counseling',
-      'Project Management',
-      'Communication',
+    platform: [
+      'Software Architecture',
+      'Platform Engineering',
+      'Microfrontends',
+      'Design Systems',
+      'Developer Experience',
+      'Observability',
+    ],
+    leadership: [
+      'Technical Leadership',
+      'Mentorship',
+      'Code Review at Scale',
+      'Architecture Councils',
+      'Scrum / Agile',
+    ],
+    earlier: [
+      'PHP',
+      'Java',
+      'Canvas API',
+      'SQL Server',
+      'PostgreSQL',
+      'Oracle',
     ],
   };
 
   const experiences = [
     {
-      title: 'Senior Frontend Engineer',
+      title: 'Senior Software Engineer II',
+      company: 'Jusbrasil',
+      location: 'Brazil',
+      period: 'Nov 2026 - Present',
+      description: [
+        'Legal tech platform. Working on Jus IA, the AI assistant for legal professionals',
+      ],
+    },
+    {
+      title: 'Frontend Architect',
       company: 'Conta Azul',
-      location: 'Joinville Region, Brazil',
-      period: 'November 2019 - Present (6 years 1 month)',
+      location: 'Joinville, Brazil',
+      period: 'Nov 2019 - Oct 2026',
       description: [
-        'Development of Conta Azul Mais products for accountants and receivables anticipation',
-        'Organization of company frontend demands (maintaining active forum among frontend developers, technical evolution backlog, career development suggestions)',
-        'Technical leadership and mentoring of frontend developers',
-        'Architecture and implementation of scalable solutions for financial products',
+        'Grew from mid-level engineer (2019) to senior (2022), specialist (2024) and architect (2025) on a SaaS platform for SMBs and accountants',
+        "Built the AI-native platform for the company's web products: shared microfrontends, starters with authentication, observability and stack standards, design engineering and DevEx",
+        'Led the Vue 2 → Vue 3 migration with an incremental rollout; the Design System reached 100% Vue 3 in March 2026',
+        'First to structure AI coding instructions across teams, standardizing how engineers work with AI tools',
+        'Team multiplier: 2,893 code reviews, organizer of the Frontend Council (2023–2026) and facilitator of the frontend guild (2021–2025)',
       ],
     },
     {
-      title: 'Mentor',
+      title: 'Volunteer Mentor',
       company: 'Codenation',
-      location: 'Joinville, Santa Catarina',
-      period: 'March 2020 - June 2020 (4 months)',
+      location: 'Joinville, Brazil',
+      period: 'Mar 2020 - Jun 2020',
       description: [
-        'Mentoring participants of AceleraDev, the developer and data scientist acceleration program by Codenation',
-        'Monitoring and providing feedback to program participants',
-        'Support for programming questions from mentees',
-        'Career guidance and professional development',
+        'Mentored participants of AceleraDev, an acceleration program for developers and data scientists, with technical feedback and programming support',
       ],
     },
     {
-      title: 'Full Stack Developer',
-      company: 'SoftExpert - Software for Excellence',
-      location: 'Joinville Region, Brazil',
-      period: 'March 2013 - November 2019 (6 years 9 months)',
+      title: 'Tech Lead',
+      company: 'Softexpert',
+      location: 'Joinville, Brazil',
+      period: 'Dec 2013 - Nov 2019',
       description: [
-        'Development of document management (ECM), process management and automation (BPM), and enterprise quality (EQM) products',
-        'Served as technical leader and scrum master for 1 year',
-        'Full-stack development focused on enterprise solutions',
-        'Team leadership and agile project management',
+        'Grew from intern to Tech Lead on an enterprise platform for document management (ECM), process management (BPM) and quality (EQM)',
+        'Built a JavaScript Canvas API tool for BPM diagrams that replaced a legacy Adobe Flash solution, later extended to root-cause analysis (5 Whys, Ishikawa)',
+        'Tech Lead and Scrum Master of the audit team for one year',
       ],
     },
   ];
 
   const education = [
     {
-      degree: 'Postgraduate in Web Technologies and Innovations',
+      degree: 'MBA in AI Engineering & Multi-Agents',
+      institution: 'FIAP',
+      location: 'São Paulo, Brazil (online)',
+      period: '2027 - 2028 (starting)',
+      details: [
+        'Agent architecture, RAG and context engineering, multi-agent orchestration, MCP and A2A, evals, observability and AgentOps',
+      ],
+    },
+    {
+      degree: 'Postgraduate Specialization in Web Technologies and Innovations',
       institution: 'Centro Universitário Senac',
       location: 'Santa Catarina, Brazil',
       period: '2016 - 2018',
-      details: [
-        'Specialization in web technologies and applications',
-        'Focus on modern frontend and backend development',
-      ],
     },
     {
       degree: 'Bachelor of Computer Science',
@@ -277,54 +259,21 @@ export default function Home(): ReactNode {
       location: 'Santa Catarina, Brazil',
       period: '2009 - 2013',
       details: [
-        'Specialization in Collaborative Systems',
-        'Research in cooperative systems with mobility support',
-        'Scientific publication on cache coherence in cooperative systems',
+        'Scientific publication on cache coherence in cooperative systems with mobility support',
       ],
     },
     {
       degree: 'Computer Technician',
-      institution:
-        'UNISOCIESC - Educational Society University of Santa Catarina',
+      institution: 'Unisociesc (Escola Técnica Tupy)',
       location: 'Santa Catarina, Brazil',
       period: '2007 - 2008',
-      details: [
-        'Technical training in hardware and software',
-        'Solid foundation in computer fundamentals',
-      ],
-    },
-  ];
-
-  const projects = [
-    {
-      name: 'E-commerce Platform',
-      description:
-        'Full-stack e-commerce application with user authentication, payment processing, and admin dashboard.',
-      technologies: ['React', 'Node.js', 'PostgreSQL', 'Stripe API', 'Docker'],
-      link: 'https://demo-ecommerce.com',
-      github: 'https://github.com/username/ecommerce-platform',
-    },
-    {
-      name: 'Task Management App',
-      description:
-        'Collaborative task management tool with real-time updates and team collaboration features.',
-      technologies: ['Vue.js', 'Firebase', 'Socket.io', 'Vuetify'],
-      link: 'https://task-manager-demo.com',
-      github: 'https://github.com/username/task-manager',
-    },
-    {
-      name: 'Weather Dashboard',
-      description:
-        'Interactive weather dashboard with location-based forecasts and historical data visualization.',
-      technologies: ['React', 'Chart.js', 'Weather API', 'Tailwind CSS'],
-      github: 'https://github.com/username/weather-dashboard',
     },
   ];
 
   return (
     <Layout
-      title={`${siteConfig.title} - Senior Frontend Engineer`}
-      description="Portfolio of Richard Borges - Senior Frontend Engineer with 6+ years of experience in React, TypeScript, and modern web technologies. Technical leader and mentor from Joinville, Brazil."
+      title={`${siteConfig.title} - Fullstack & AI Engineer`}
+      description="Richard Borges, Fullstack & AI Engineer with 13+ years building products end to end. Senior Software Engineer II at Jusbrasil, working on Jus IA."
     >
       <StructuredData />
       <CompactHeader />
@@ -333,14 +282,27 @@ export default function Home(): ReactNode {
         <ResumeSection title="Professional Summary">
           <div className={styles.summary}>
             <p>
-              I discovered my passion for working with computers since my first
-              typing course (1999) at 8 years old, driven by curiosity about how
-              things work and technological fascination. Today, graduated as a
-              computer technician from Escola Técnica Tupy (2008), with a
-              bachelor&apos;s degree in Computer Science from UDESC (2013) and a
-              postgraduate degree in web technologies and applications from
-              SENAC (2018), I remain passionate about the field and always
-              inspired to find new ways to acquire knowledge.
+              Fullstack and AI engineer with 13+ years building products end to
+              end, now a Senior Software Engineer II at Jusbrasil working on Jus
+              IA, the AI assistant for legal professionals. My focus is AI
+              engineering on solid fullstack foundations: agents and multi-agent
+              systems, MCP and context engineering, built with TypeScript,
+              Node.js and good system design. In 2027 I start an MBA in AI
+              Engineering &amp; Multi-Agents at FIAP.
+            </p>
+            <p>
+              At Conta Azul I grew from mid-level engineer to architect in
+              almost 7 years. I built the AI-native platform for the
+              company&apos;s web products (shared microfrontends, starters,
+              DevEx and AI coding instructions), led the Design System migration
+              to Vue 3 and worked as a team multiplier, with 2,893 code reviews.
+            </p>
+            <p>
+              A career driven by curiosity since my first typing course at age
+              8, with a technical degree (Tupy, 2008), a Bachelor&apos;s in
+              Computer Science (UDESC, 2013) and a postgraduate specialization
+              in Web Technologies (Senac, 2018). I keep studying in public in
+              the Learning Hubs: AI agents, system design, backend and cloud.
             </p>
           </div>
         </ResumeSection>
@@ -349,33 +311,41 @@ export default function Home(): ReactNode {
         <ResumeSection title="Technical Skills">
           <div className={styles.skillsGrid}>
             <div className={styles.skillCategory}>
-              <h3>Frontend Development</h3>
+              <h3>AI Engineering</h3>
               <div className={styles.skillsList}>
-                {skills.frontend.map((skill, index) => (
+                {skills.ai.map((skill, index) => (
                   <SkillBadge key={index} skill={skill} />
                 ))}
               </div>
             </div>
             <div className={styles.skillCategory}>
-              <h3>Backend Development</h3>
+              <h3>Fullstack</h3>
               <div className={styles.skillsList}>
-                {skills.backend.map((skill, index) => (
+                {skills.fullstack.map((skill, index) => (
                   <SkillBadge key={index} skill={skill} />
                 ))}
               </div>
             </div>
             <div className={styles.skillCategory}>
-              <h3>Tools & Technologies</h3>
+              <h3>Platform & Architecture</h3>
               <div className={styles.skillsList}>
-                {skills.tools.map((skill, index) => (
+                {skills.platform.map((skill, index) => (
                   <SkillBadge key={index} skill={skill} />
                 ))}
               </div>
             </div>
             <div className={styles.skillCategory}>
-              <h3>Soft Skills</h3>
+              <h3>Leadership</h3>
               <div className={styles.skillsList}>
-                {skills.soft.map((skill, index) => (
+                {skills.leadership.map((skill, index) => (
+                  <SkillBadge key={index} skill={skill} />
+                ))}
+              </div>
+            </div>
+            <div className={styles.skillCategory}>
+              <h3>Earlier in my career</h3>
+              <div className={styles.skillsList}>
+                {skills.earlier.map((skill, index) => (
                   <SkillBadge key={index} skill={skill} />
                 ))}
               </div>
@@ -399,22 +369,6 @@ export default function Home(): ReactNode {
           </div>
         </ResumeSection>
 
-        {/* Featured Projects */}
-        <ResumeSection title="Featured Projects">
-          <div className={styles.projectsList}>
-            {projects.map((project, index) => (
-              <ProjectItem
-                key={index}
-                name={project.name}
-                description={project.description}
-                technologies={project.technologies}
-                link={project.link}
-                github={project.github}
-              />
-            ))}
-          </div>
-        </ResumeSection>
-
         {/* Education */}
         <ResumeSection title="Education">
           <div className={styles.educationList}>
@@ -432,18 +386,21 @@ export default function Home(): ReactNode {
         </ResumeSection>
 
         {/* Certifications */}
-        <ResumeSection title="Certifications & Achievements">
+        <ResumeSection title="Recent Certifications">
           <div className={styles.certifications}>
             <ul className={styles.certificationsList}>
-              <li>Duolingo English Fluency: Advanced (estimated)</li>
               <li>
-                Scientific Publication: &quot;EVALUATION OF A STRATEGY TO ENSURE
-                CACHE COHERENCE AND PERCEPTION IN COOPERATIVE SYSTEMS WITH
-                MOBILITY SUPPORT&quot;
+                Claude Code 101 and Claude Code in Action (Anthropic, 2026)
               </li>
-              <li>Certified Mentor - AceleraDev Codenation Program</li>
-              <li>Experienced Technical Leader and Scrum Master</li>
-              <li>Organizer of technical forums and career development</li>
+              <li>
+                Mastra 101 and Build Your First Agent in TypeScript (Mastra,
+                2026)
+              </li>
+              <li>From Senior to Staff+ (LinuxTips, 2025)</li>
+              <li>
+                Notion Academy: Essentials, Workflows, Advanced and AI (2026)
+              </li>
+              <li>Duolingo English Fluency: Advanced (estimated)</li>
             </ul>
           </div>
         </ResumeSection>

@@ -5,9 +5,9 @@ const StructuredData = () => {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Richard Borges',
-    jobTitle: 'Senior Frontend Engineer',
+    jobTitle: 'Senior Software Engineer II',
     description:
-      'Senior Frontend Engineer with 6+ years of experience in React, TypeScript, and modern web technologies. Technical leader and mentor passionate about clean code and continuous learning.',
+      'Fullstack & AI Engineer with 13+ years building products end to end. Senior Software Engineer II at Jusbrasil (Jus IA).',
     url: 'https://richardborgesdev.github.io/portfolio/',
     image: 'https://avatars.githubusercontent.com/u/19519036?v=4',
     sameAs: [
@@ -22,7 +22,7 @@ const StructuredData = () => {
     },
     worksFor: {
       '@type': 'Organization',
-      name: 'Conta Azul',
+      name: 'Jusbrasil',
     },
     alumniOf: [
       {
@@ -35,14 +35,15 @@ const StructuredData = () => {
       },
     ],
     knowsAbout: [
-      'React',
+      'AI Engineering',
+      'AI Agents',
+      'Multi-agent Systems',
+      'Model Context Protocol',
+      'Context Engineering',
+      'Fullstack Development',
       'TypeScript',
-      'JavaScript',
-      'Frontend Development',
-      'Web Development',
-      'Technical Leadership',
-      'Mentoring',
-      'Agile Development',
+      'Node.js',
+      'Software Architecture',
     ],
     email: 'rbdevcontact@gmail.com',
   };
